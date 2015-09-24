@@ -22,15 +22,15 @@ WordPress is an open-source blogging platform built in PHP featuring highly-exte
 ## Under Assessment
 All software that is being assessed by the internal technology subcommittee is listed below - This section will be updated periodically by the subcommittee to include any and all findings regarding the different software platforms under review and their potential to assist our organization moving forward. Further information on each platform can be found in their individual Wiki pages (not finished yet.)
 
-### Liquid Feedback
+### [Liquid Feedback](https://github.com/opensourceparty/Open-Source-Party/wiki/Liquid-Feedback)
 
-### Meteor
+### [Meteor](https://github.com/opensourceparty/Open-Source-Party/wiki/Meteor)
 Meteor is an open-source Node.js framework built entirely in JavaScript and is the foundation of the nearly-completed [X-Party](http://xpartytest.meteor.com) prototype software featuring a realtime voting and decision-making platform and discussion board. It offers a highly-streamlined development environment utilizing an MVVM design pattern and offering rapid development and reactive (or 'live-updating') templating.
 
 More information on this platform can be found at [http://meteor.com](http://meteor.com)
 
-### WordPress
+### [WordPress](https://github.com/opensourceparty/Open-Source-Party/wiki/WordPress)
 WordPress is an open-source blogging platform built in PHP featuring highly-extendable functionality and a massive support community. It is currently in use for our organization's home page, but its potential to provide additional features and services in the form of plugins or custom development is currently being review.
 
-### Trello
+### [Trello](https://github.com/opensourceparty/Open-Source-Party/wiki/Trello)
 Trello is a task-management platform featuring a robust "To-Do" engine and offers a highly streamlined interface and full integration with the Slack platform.
