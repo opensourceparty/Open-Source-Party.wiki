@@ -20,7 +20,7 @@ WordPress is an open-source blogging platform built in PHP featuring highly-exte
 ***
 
 ## Under Assessment
-All software that is being assessed by the internal technology subcommittee is listed below - This section will be updated periodically by the subcommittee to include any and all findings regarding the different software platforms under review and their potential to assist our organization moving forward. Further information on each platform can be found in their individual Wiki pages (not finished yet.)
+All software that is being assessed by the internal technology subcommittee is listed below - This section will be updated periodically by the subcommittee to include any and all findings regarding the different software platforms under review and their potential to assist our organization moving forward. Further information on each platform can be found in their individual Wiki pages, which can be reached by clicking the headings below.
 
 ### [Liquid Feedback](https://github.com/opensourceparty/Open-Source-Party/wiki/Liquid-Feedback)
 
