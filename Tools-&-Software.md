@@ -15,7 +15,7 @@ Loomio is a collaborative decision-making and voting platform - We are currently
 Our Github repository is being used to both host any and all internal software that we implement or develop, as well as our organization's Wiki site. The Github repository is located at [https://github.com/opensourceparty](https://github.com/opensourceparty).
 
 ### WordPress
-WordPress is an open-source blogging platform built in PHP featuring highly-extendable functionality and a massive support community. It is currently in use for our organization's home page, but its potential to provide additional features and services in the form of plugins or custom development is currently being review. See the section below for additional findings regarding this software platform.
+WordPress is an open-source blogging platform built in PHP featuring highly-extendable functionality and a massive support community. It is currently in use for our organization's home page, but its potential to provide additional features and services in the form of plugins or custom development is currently being review. See the section [below](https://github.com/opensourceparty/Open-Source-Party/wiki/Tools-&-Software#wordpress-1) for additional findings regarding this software platform.
 
 ***
 
