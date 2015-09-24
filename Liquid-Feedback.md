@@ -1,0 +1,1 @@
+This section is for findings regarding the Liquid Feedback software assessment.
