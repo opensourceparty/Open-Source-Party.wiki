@@ -1,1 +1,1 @@
-This section is for findings regarding the Liquid Feedback software assessment.
+This section is for findings regarding the Meteor software assessment.
