@@ -7,3 +7,5 @@ If you add pages to this wiki, please maintain the hierarchical table of content
 ## Table of Contents
 
 * [Repo Organization](https://github.com/opensourceparty/Open-Source-Party/wiki/Repo-Orgainization)
+
+* [Proposals and Issues](https://github.com/opensourceparty/Open-Source-Party/wiki/Proposals-and-Issues)
