@@ -30,7 +30,7 @@ Meteor is an open-source Node.js framework built entirely in JavaScript and is t
 More information on this platform can be found at [http://meteor.com](http://meteor.com)
 
 ### [WordPress](https://github.com/opensourceparty/Open-Source-Party/wiki/WordPress)
-WordPress is an open-source blogging platform built in PHP featuring highly-extendable functionality and a massive support community. It is currently in use for our organization's home page, but its potential to provide additional features and services in the form of plugins or custom development is currently being review.
+WordPress is an open-source blogging platform built in PHP featuring highly-extendable functionality and a massive support community. It is currently in use for our organization's home page, but its potential to provide additional features and services in the form of plugins or custom development is currently being reviewed.
 
 ### [Trello](https://github.com/opensourceparty/Open-Source-Party/wiki/Trello)
 Trello is a task-management platform featuring a robust "To-Do" engine and offers a highly streamlined interface and full integration with the Slack platform.
