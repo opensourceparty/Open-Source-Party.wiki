@@ -34,3 +34,6 @@ WordPress is an open-source blogging platform built in PHP featuring highly-exte
 
 ### [Trello](https://github.com/opensourceparty/Open-Source-Party/wiki/Trello)
 Trello is a task-management platform featuring a robust "To-Do" engine and offers a highly streamlined interface and full integration with the Slack platform.
+
+### [Condorcet Internet Voting Service](http://civs.cs.cornell.edu/)
+A simple online voting system. Maintained by the university of Cornell, this platforms offers a simple voting system using the [Schulze Variant](https://en.wikipedia.org/wiki/Schulze_method) of the [Condorcet Method](https://en.wikipedia.org/wiki/Condorcet_method) (other variations can be used too). This can be useful for those situations where Loomio's Consensus method can be very cumbersome (i.e. when selecting one choice over a selection of candidates)
