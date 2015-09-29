@@ -22,6 +22,11 @@ WordPress is an open-source blogging platform built in PHP featuring highly-exte
 ## Under Assessment
 All software that is being assessed by the internal technology subcommittee is listed below - This section will be updated periodically by the subcommittee to include any and all findings regarding the different software platforms under review and their potential to assist our organization moving forward. Further information on each platform can be found in their individual Wiki pages, which can be reached by clicking the headings below.
 
+### [Loomio](https://github.com/opensourceparty/Open-Source-Party/wiki/Loomio)
+Loomio is a collaborative decision-making and voting platform - We are currently investigating its long-term feasibility as a voting solution, but while this assessment is ongoing, we are using this system for internal dialogue and voting. Our Loomio group can be found at [https://www.loomio.org/g/UhC86xms/united-states-open-source-party](https://www.loomio.org/g/UhC86xms/united-states-open-source-party).
+
+More information on Loomio can be found on their website at [http://www.loomio.com](http://www.loomio.com)
+
 ### [Liquid Feedback](https://github.com/opensourceparty/Open-Source-Party/wiki/Liquid-Feedback)
 
 ### [Meteor](https://github.com/opensourceparty/Open-Source-Party/wiki/Meteor)
