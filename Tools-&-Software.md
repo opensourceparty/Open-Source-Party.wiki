@@ -35,8 +35,12 @@ WordPress is an open-source blogging platform built in PHP featuring highly-exte
 ### [Trello](https://github.com/opensourceparty/Open-Source-Party/wiki/Trello)
 Trello is a task-management platform featuring a robust "To-Do" engine and offers a highly streamlined interface and full integration with the Slack platform.
 
-### [Condorcet Internet Voting Service](http://civs.cs.cornell.edu/)
+Information about Trello can be found on their homepage at [http://www.trello.com](http://www.trello.com)
+
+### [Condorcet Internet Voting Service](https://github.com/opensourceparty/Open-Source-Party/wiki/Condorcet_Internet_Voting_Service)
 A simple online voting system. Maintained by the university of Cornell, this platforms offers a simple voting system using the [Schulze Variant](https://en.wikipedia.org/wiki/Schulze_method) of the [Condorcet Method](https://en.wikipedia.org/wiki/Condorcet_method) (other variations can be used too). This can be useful for those situations where Loomio's Consensus method can be very cumbersome (i.e. when selecting one choice over a selection of candidates)
 
 ### [OpenSTV] (http://www.openstv.org/)
 OpenSTV is desktop software for counting ranked-choice ballots for election methods such as the single transferable vote, instant runoff voting, and Condorcet voting. OpenSTV will run on MS Windows and Mac OS X. There also appears to be a website. Suggested by Krist.
+
+Information on OpenSTV can be found on their website at [http://www.openstv.org](http://www.openstv.org)
