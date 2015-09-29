@@ -37,7 +37,7 @@ Trello is a task-management platform featuring a robust "To-Do" engine and offer
 
 Information about Trello can be found on their homepage at [http://www.trello.com](http://www.trello.com)
 
-### [Condorcet Internet Voting Service](https://github.com/opensourceparty/Open-Source-Party/wiki/Condorcet_Internet_Voting_Service)
+### [Condorcet Internet Voting Service](https://github.com/opensourceparty/Open-Source-Party/wiki/Condorcet-Internet-Voting-Service)
 A simple online voting system. Maintained by the university of Cornell, this platforms offers a simple voting system using the [Schulze Variant](https://en.wikipedia.org/wiki/Schulze_method) of the [Condorcet Method](https://en.wikipedia.org/wiki/Condorcet_method) (other variations can be used too). This can be useful for those situations where Loomio's Consensus method can be very cumbersome (i.e. when selecting one choice over a selection of candidates)
 
 Information on the Condorcet Internet Voting Service can be found on their website at [http://civs.cs.cornell.edu/](http://civs.cs.cornell.edu/)
