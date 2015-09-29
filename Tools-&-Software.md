@@ -40,7 +40,9 @@ Information about Trello can be found on their homepage at [http://www.trello.co
 ### [Condorcet Internet Voting Service](https://github.com/opensourceparty/Open-Source-Party/wiki/Condorcet_Internet_Voting_Service)
 A simple online voting system. Maintained by the university of Cornell, this platforms offers a simple voting system using the [Schulze Variant](https://en.wikipedia.org/wiki/Schulze_method) of the [Condorcet Method](https://en.wikipedia.org/wiki/Condorcet_method) (other variations can be used too). This can be useful for those situations where Loomio's Consensus method can be very cumbersome (i.e. when selecting one choice over a selection of candidates)
 
-### [OpenSTV] (http://www.openstv.org/)
+Information on the Condorcet Internet Voting Service can be found on their website at [http://civs.cs.cornell.edu/](http://civs.cs.cornell.edu/)
+
+### [OpenSTV] (https://github.com/opensourceparty/Open-Source-Party/wiki/OpenSTV)
 OpenSTV is desktop software for counting ranked-choice ballots for election methods such as the single transferable vote, instant runoff voting, and Condorcet voting. OpenSTV will run on MS Windows and Mac OS X. There also appears to be a website. Suggested by Krist.
 
 Information on OpenSTV can be found on their website at [http://www.openstv.org](http://www.openstv.org)
