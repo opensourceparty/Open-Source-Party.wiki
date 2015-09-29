@@ -1,4 +1,4 @@
-This is a placeholder for information regarding OpenSTV.
+This section is for findings regarding the OpenSTV software assessment.
 
 ## FINDINGS
 
