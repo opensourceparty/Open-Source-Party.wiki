@@ -30,7 +30,7 @@ Loomio is a collaborative decision-making and voting platform - We are currently
 ### [Liquid Feedback](https://github.com/opensourceparty/Open-Source-Party/wiki/Liquid-Feedback)
 
 ### [Meteor](https://github.com/opensourceparty/Open-Source-Party/wiki/Meteor)
-Meteor is an open-source Node.js framework built entirely in JavaScript and is the foundation of the nearly-completed [X-Party](http://xpartytest.meteor.com) prototype software featuring a realtime voting and decision-making platform and discussion board. It offers a highly-streamlined development environment utilizing an MVVM design pattern and offering rapid development and reactive (or 'live-updating') templating.
+Meteor is an open-source Node.js framework built entirely in JavaScript and is the foundation of the [X-Party](http://xpartytest.meteor.com) prototype software featuring a realtime voting and decision-making platform and discussion board. It offers a highly-streamlined development environment utilizing an MVVM design pattern and offering rapid development and reactive (or 'live-updating') templating.
 
 [Homepage](http://meteor.com) - [Findings](https://github.com/opensourceparty/Open-Source-Party/wiki/Meteor)
 
