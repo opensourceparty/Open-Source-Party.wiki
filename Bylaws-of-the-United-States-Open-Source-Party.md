@@ -1,5 +1,21 @@
-EXECUTIVE COMMITTEE (Passed on September 30, 2015)
+# ARTICLE 1: Name and Objects (Passed October 30, 2015)
 
+1.1
+The name of the Party shall be the “United States Open Source Party” and is referred to in this Constitution as “the Party”.
+
+1.2
+The objectives of the Party shall be:
+
+1.2.1.
+To provide a forum for all citizens to have their say and influence the policies and platform of the Party.
+
+1.2.2.
+To achieve the objectives set forth in the Preamble to this Constitution.
+
+1.3.
+To achieve such objects, we seek to elect the party’s candidates to local, state and federal public authorities, to fuse with other parties, and to endorse existing candidates and legislation.
+
+# Article 2, EXECUTIVE COMMITTEE (Passed on September 30, 2015)
 
 0.1.
 The Party leadership shall initially consist of the following officers:
