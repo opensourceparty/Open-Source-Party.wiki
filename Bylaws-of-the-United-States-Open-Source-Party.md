@@ -1,4 +1,6 @@
-# ARTICLE 1: Name and Objects (Passed October 30, 2015)
+# ARTICLE 1: Name and Objects 
+
+(Passed October 30, 2015)
 
 1.1
 The name of the Party shall be the “United States Open Source Party” and is referred to in this Constitution as “the Party”.
