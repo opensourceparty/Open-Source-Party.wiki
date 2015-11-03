@@ -17,7 +17,9 @@ To achieve the objectives set forth in the Preamble to this Constitution.
 1.3.
 To achieve such objects, we seek to elect the party’s candidates to local, state and federal public authorities, to fuse with other parties, and to endorse existing candidates and legislation.
 
-# Article 2, EXECUTIVE COMMITTEE (Passed on September 30, 2015)
+# Article 2, EXECUTIVE COMMITTEE 
+
+(Passed on September 30, 2015)
 
 0.1.
 The Party leadership shall initially consist of the following officers:
