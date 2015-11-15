@@ -1,3 +1,20 @@
+## Preamble
+(Passed November 14, 2015)
+
+We come together in common purpose: To revitalize American democracy.
+
+We intend to keep our Republic. We intend to fortify our capacities to govern our governments. We intend to run our local, state and federal jurisdictions in a manner that advances the liberty and well-being of all the people.
+
+Our instrument is the United States Open Source Party, an association predicated on engendering civic transformation through free expression, collaborative endeavor, and constructive political action. We embrace the techniques of Open Source innovation as a model for transparent, accountable governance.
+
+The United States of America emerged from a revolution that established participatory democracy as a sacred principle of rule. The rights and obligations of participation were extended over time, each extension representing a hard won revolution of its own. This generation of Americans faces exceptional challenges to participatory democracy, an effective reversal of all that was gained, as secretive elites exploit increasingly complex and opaque institutional processes to stifle effective public engagement. Those elites have concentrated more and more power among themselves, engineering political outcomes that benefit the few at the expense of the many.
+
+Open Source techniques will equip us to overcome these exceptional challenges, using the principle of open participation to reinforce and advance its domain.
+
+We, the members of the Open Source Party, declare our association in the spirit of intelligent, inclusive, and resourceful problem-solving. We intend to animate a democracy that is truly and undeniably worthy of the name. In response to the crisis that threatens our Republic, we are dedicated to a strategy of means that justify ends.
+
+Policy Platforms (To Be Determined)
+
 # ARTICLE 1: Name and Objects 
 
 (Passed October 30, 2015)
