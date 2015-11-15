@@ -13,7 +13,7 @@ Open Source techniques will equip us to overcome these exceptional challenges, u
 
 We, the members of the Open Source Party, declare our association in the spirit of intelligent, inclusive, and resourceful problem-solving. We intend to animate a democracy that is truly and undeniably worthy of the name. In response to the crisis that threatens our Republic, we are dedicated to a strategy of means that justify ends.
 
-Policy Platforms:
+# Policy Platforms:
 
 We vigorously and officially supports Net Neutrality as defined by the Electronic Frontier Foundation.
 (Passed November 9, 2015)
